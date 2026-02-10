@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# SSL certificates
+ssl/
+
+# Test results
+test_results/
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+*.backup
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated images (don't commit user data)
+static/generated/*.png
+static/generated/*.jpg
+static/metadata/*.json
+
+# Node modules (frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.npmrc
+
+# Azure
+.azure/
+
